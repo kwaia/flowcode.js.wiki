@@ -1,7 +1,7 @@
 Getting Started
 ---------------
 
-1. `git clone https://github.com/flowcode/flowcode.git flowcode`
+1. `git clone https://github.com/kwaia/flowcode.git flowcode`
 2. `cd flowcode`
 3. `npm i`
 4. `grunt build`
