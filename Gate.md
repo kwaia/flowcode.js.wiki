@@ -10,9 +10,11 @@ Input ports:
 * `st_open`: `boolean`
 
 Output ports:
+* `b_all`: `{d_val: V, st_open: boolean}`
+* `b_d_val`: `V`
 * `d_val`: `V`
 
-Forwards input value when gate is open. Operates in either independent or joined input mode.
+Forwards input value when gate is open. Operates in either independent or joined input mode. Bounces input when gate is closed.
 
 ```typescript
 import {connect} from "flowcode";

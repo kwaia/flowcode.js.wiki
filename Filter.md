@@ -8,9 +8,11 @@ Input ports:
 * `d_val`: `V`
 
 Output ports:
+* `b_d_val`: `V`
 * `d_val`: `V`
+* `ev_err`: `string`
 
-Filters input values according to a filter callback.
+Filters input values according to a filter callback. Bounces input, and emits stringified error when callback throws.
 
 ```typescript
 import {connect} from "flowcode";

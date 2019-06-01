@@ -8,9 +8,11 @@ Input ports:
 * `d_val`: `I`
 
 Output ports:
+* `b_d_val`: `O`
 * `d_val`: `O`
+* `ev_err`: `string`
 
-Maps input value according to mapper callback.
+Maps input value according to mapper callback. Bounces input, and emits stringified error when callback throws.
 
 ```typescript
 import {connect} from "flowcode";

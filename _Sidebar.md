@@ -25,6 +25,7 @@
         2. [[Buffer]]
         3. [[Splitter]]
         4. [[Merger]]
+        5. [[Switcher]]
         5. [[Syncer]]
     7. Asynchronicity
         1. [[Sampler]]
@@ -34,4 +35,5 @@
         2. [[Demuxer]]
     9. Timing
         1. [[Delayer]]
+        1. [[Ticker]]
 5. [[Contributing]]
