@@ -4,9 +4,10 @@ Most nodes have a fixed number of ports. Some nodes however, like flow control n
 
 * **"d_"**: Receive or send data. Anything that qualifies as payload fall into this category.
 * **"st_"**: Receive or send state variables. If a node maintains state, its changed values should be communicated ports named like this.
-* **"ev_"**: Receive or send events. Events signal some change about the node, that is not tied to state.
+* **"a_"**: Receive actions. If the node maintains a state, it is changed through ports anemd like this.
+* **"ev_"**: Send events. Events signal some change about the node, that is not tied to state.
 * **"err_"**: Sends error event. Separate from "ev_" for clarity.
-* **"b_"**: Sends bounced inputs. Used in fault-tolerant nodes, and is followed by the name of the input port it bounces. Eg. "b_d_val".
+* **"b_"**: Sends bounced inputs. Prefix is followed by the name of the input port it bounces. Eg. "b_d_val".
 
 ```typescript
 import {createGate} from "flowcode-flow";
